@@ -99,6 +99,7 @@
 | **Stripe Billing** | [Lago](https://github.com/getlago/lago) | ![Stars](https://img.shields.io/github/stars/getlago/lago?style=flat-square&label=%E2%AD%90) | Usage-based billing and complex subscription logic. |
 | **DocuSign** | [Documenso](https://github.com/documenso/documenso) | ![Stars](https://img.shields.io/github/stars/documenso/documenso?style=flat-square&label=%E2%AD%90) | Legally binding e-signatures you host yourself. |
 | **Gusto / Rippling**| [ERPNext](https://github.com/frappe/erpnext) | ![Stars](https://img.shields.io/github/stars/frappe/erpnext?style=flat-square&label=%E2%AD%90) | HRIS, Payroll, and full employee lifecycle mgmt. |
+| **Corporate Virtual Cards / Agent Spend** | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | ![Stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat-square) | MIT MCP server & Ed25519 API for crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards. |
 
 ### Data & Analytics
 | Paid SaaS | Open Source Alternative | Traction | Description |
