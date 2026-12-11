@@ -135,6 +135,7 @@
 *   [ ] **[Logo.com](https://logo.com) / [Looka](https://looka.com):** Instant AI branding.
 *   [ ] **[Lapa.ninja](https://lapa.ninja):** Landing page inspiration.
 *   [ ] **[Stripe Atlas](https://stripe.com/atlas):** Incorporation and US banking.
+*   [ ] **[LLCformation.cc](https://llcformation.cc/services/stripe-atlas/alternatives):** Primary-source 2027 comparison of all 50 US states' LLC filing fees, annual reports (Wyoming $100+$60/yr vs Delaware $110+$400/yr), EIN without SSN, and 20+ formation services so US and non-US bootstrappers can check real 5-year costs before incorporating.
 *   [ ] **[Shadcn/UI](https://ui.shadcn.com):** Modern React UI library.
 
 ### Phase 2: The Tech Stack (The "Speed" Boilerplates)
