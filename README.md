@@ -31,6 +31,7 @@
 *   [Data & Analytics](#data--analytics)
 *   [Automation & Internal Tools](#automation--internal-tools)
 *   [AI Agents & LLM Ops](#ai-agents--llm-ops)
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier + 50% off for startups).
 
 ### [🗺 Part II: The Master Roadmap (Idea to Exit)](#-part-ii-the-master-roadmap-idea-to-exit)
 *   **[Phase 0: Research & Ideation](#phase-0-research--ideation)** (Finding the Gap)
