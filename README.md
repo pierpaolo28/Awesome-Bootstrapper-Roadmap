@@ -91,6 +91,7 @@
 | **HubSpot CRM** | [Twenty](https://github.com/twentyhq/twenty) | ![Stars](https://img.shields.io/github/stars/twentyhq/twenty?style=flat-square&label=%E2%AD%90) | Modern, developer-first CRM built on your own DB. |
 | **Intercom** | [Chatwoot](https://github.com/chatwoot/chatwoot) | ![Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=flat-square&label=%E2%AD%90) | Omni-channel support (Live chat, Email, WhatsApp). |
 | **Mailchimp** | [Listmonk](https://github.com/knadh/listmonk) / [Mautic](https://github.com/mautic/mautic) | ![Stars](https://img.shields.io/github/stars/knadh/listmonk?style=flat-square&label=%E2%AD%90) | Newsletter management and marketing automation. |
+| **Pipedrive** | [obop](https://github.com/SpaceCorps/obop) | ![Stars](https://img.shields.io/github/stars/SpaceCorps/obop?style=flat-square&label=%E2%AD%90) | Self-hosted CRM for tracking deals, preparing quotes and invoicing customers. |
 | **Typeform** | [Formbricks](https://github.com/formbricks/formbricks) | ![Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=flat-square&label=%E2%AD%90) | In-product surveys and experience management. |
 
 ### Finance & Legal
