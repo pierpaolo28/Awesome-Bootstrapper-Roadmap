@@ -159,6 +159,7 @@
 
 ### Phase 6: Post-Launch Growth (Sustainable Traffic)
 *   [ ] **[AlternativeTo](https://alternativeto.net):** Capture traffic from paid competitors.
+*   [ ] **[WhiteLabelSaaS](https://whitelabelsaas.io):** Free verified directory listing for B2B SaaS products with white-label or agency reseller tiers.
 *   [ ] **[TheresAnAIForThat](https://theresanaiforthat.com):** Crucial for AI tool SEO.
 *   [ ] **[SubmitJuice](https://submitjuice.com):** Automate directory submissions.
 
